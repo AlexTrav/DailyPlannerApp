@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEF1F8"
+    android:padding="24dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Заголовок -->
+        <TextView
+            android:id="@+id/tvEditTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/edit_task_title"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2D2D2D"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Название -->
+        <TextView
+            android:id="@+id/tvLabelName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/edit_name_text_view_title"
+            android:textSize="14sp"
+            android:textColor="#6A6A6A"
+            android:layout_marginTop="20dp"
+            app:layout_constraintTop_toBottomOf="@id/tvEditTitle"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <EditText
+            android:id="@+id/etEditName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:autofillHints="no"
+            android:background="@drawable/edittext_bg"
+            android:hint="@string/edit_task_hint_title"
+            android:inputType="text"
+            android:padding="16dp"
+            android:textSize="15sp"
+            app:layout_constraintTop_toBottomOf="@id/tvLabelName"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="6dp" />
+
+        <!-- Описание -->
+        <TextView
+            android:id="@+id/tvLabelDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/edit_desc_text_view_title"
+            android:textSize="14sp"
+            android:textColor="#6A6A6A"
+            android:layout_marginTop="20dp"
+            app:layout_constraintTop_toBottomOf="@id/etEditName"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <EditText
+            android:id="@+id/etEditDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:autofillHints="no"
+            android:background="@drawable/edittext_bg"
+            android:hint="@string/edit_task_hint_description"
+            android:inputType="textMultiLine"
+            android:minLines="6"
+            android:maxLines="50"
+            android:gravity="top"
+            android:scrollbars="vertical"
+            android:padding="16dp"
+            android:textSize="15sp"
+            app:layout_constraintTop_toBottomOf="@id/tvLabelDescription"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="6dp" />
+
+        <!-- Кнопка -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveChanges"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/edit_task_save_button"
+            android:textColor="@android:color/white"
+            android:textSize="14sp"
+            android:backgroundTint="#7B68EE"
+            app:cornerRadius="20dp"
+            android:layout_marginTop="24dp"
+            app:layout_constraintTop_toBottomOf="@id/etEditDescription"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
